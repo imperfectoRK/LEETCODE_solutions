@@ -90,6 +90,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0098-validate-binary-search-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
 |  |
@@ -107,4 +108,16 @@
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0424-longest-repeating-character-replacement) |
+## Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0098-validate-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0098-validate-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
