@@ -23,6 +23,7 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
 | [1486-xor-operation-in-an-array](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/1486-xor-operation-in-an-array) |
 ## Bit Manipulation
 |  |
@@ -120,4 +121,12 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0098-validate-binary-search-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
