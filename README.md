@@ -23,6 +23,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
 | [1486-xor-operation-in-an-array](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/1486-xor-operation-in-an-array) |
 ## Bit Manipulation
@@ -124,9 +125,14 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
