@@ -7,6 +7,7 @@
 | [0037-sudoku-solver](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0051-n-queens) |
 | [0074-search-a-2d-matrix](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0074-search-a-2d-matrix) |
+| [0120-triangle](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0120-triangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0260-single-number-iii) |
 | [0931-minimum-falling-path-sum](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0931-minimum-falling-path-sum) |
@@ -129,6 +130,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
+| [0120-triangle](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0120-triangle) |
 | [0931-minimum-falling-path-sum](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0931-minimum-falling-path-sum) |
 ## Memoization
 |  |
