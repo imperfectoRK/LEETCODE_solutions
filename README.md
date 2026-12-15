@@ -9,6 +9,7 @@
 | [0074-search-a-2d-matrix](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0260-single-number-iii) |
+| [0931-minimum-falling-path-sum](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 ## Backtracking
 |  |
@@ -42,6 +43,7 @@
 | [0037-sudoku-solver](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0931-minimum-falling-path-sum](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0931-minimum-falling-path-sum) |
 ## Dancing Links
 |  |
 | ------- |
@@ -127,6 +129,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0070-climbing-stairs) |
+| [0931-minimum-falling-path-sum](https://github.com/imperfectoRK/LEETCODE_solutions/tree/master/0931-minimum-falling-path-sum) |
 ## Memoization
 |  |
 | ------- |
